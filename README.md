@@ -3,10 +3,15 @@
 Défi data.gouv : identifier et prévoir les facteurs de sévérité des allergies
 à partir de la base Allergen Chip Challenge (4 271 patients, 241 IgE).
 
-## Lancer le projet
-    docker build -t allergies .
-    docker run -p 8888:8888 -v "$(pwd)":/app allergies
-Puis ouvrir http://localhost:8888
+## Installation
+Prérequis : uv (https://docs.astral.sh/uv/)
+
+    uv sync
+
+Puis ouvrir les notebooks dans VS Code avec le noyau `.venv`,
+ou lancer JupyterLab :
+
+    uv run jupyter lab
 
 ## Données
 - La base est à télécharger sur https://www.data.gouv.fr/datasets/allergen-chip-challenge
